@@ -55,7 +55,7 @@ const Index = () => {
               className="w-full sm:w-auto gap-2"
               asChild
             >
-              <a href="https://github.com/BernardoBorbaR/TCC-LibrasConnect" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/BernardoBorbaR/Landing-Page-TCC" target="_blank" rel="noopener noreferrer">
                 <Github className="w-5 h-5" />
                 Ver no GitHub
               </a>
@@ -131,7 +131,7 @@ const Index = () => {
                 Seja você um desenvolvedor experiente ou alguém começando sua jornada na programação, sua contribuição é valiosa. Juntos, podemos construir uma ponte de comunicação que beneficie milhões de brasileiros.
               </p>
               <Button size="lg" className="mt-4 gap-2" asChild>
-                <a href="https://github.com/BernardoBorbaR/TCC-LibrasConnect" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/BernardoBorbaR/Landing-Page-TCC" target="_blank" rel="noopener noreferrer">
                   <Github className="w-5 h-5" />
                   Contribuir no GitHub
                 </a>
